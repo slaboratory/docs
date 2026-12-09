@@ -201,7 +201,7 @@
         <header>
             <div class="logo-placeholder">P</div>
             <h1>PomoTime Privacy Policy</h1>
-            <p class="subtitle">Effective Date: November 19, 2026</p>
+            <p class="subtitle">Effective Date: December 9, 2026</p>
             <nav class="doc-nav" aria-label="Legal documents">
                 <a href="privacy.html" class="active">Privacy Policy</a>
                 <a href="terms.html">Terms of Service</a>
@@ -214,7 +214,7 @@
             <section>
                 <h2>1. Introduction</h2>
                 <p>Welcome to <strong>PomoTime</strong> ("we", "our", "us"), a Pomodoro timer, mindful recovery, and
-                    productivity application for Android and iOS developed by <strong>SLaboratory</strong>. We are
+                    productivity application for Android and iOS developed by <strong>Spider Laboratory</strong>. We are
                     committed to protecting your privacy and minimizing data collection.</p>
                 <p>This Privacy Policy explains how PomoTime handles local data on your device and limited diagnostic
                     and subscription data processed through third-party infrastructure providers. By using PomoTime, you
@@ -225,12 +225,12 @@
                 <h2>2. Information We Collect &amp; Store</h2>
                 <div class="callout">
                     <strong>No Account Required:</strong> PomoTime does not require user registration, passwords, email
-                    addresses, or a cloud account on SLaboratory servers.
+                    addresses, or a cloud account on Spider Laboratory servers.
                 </div>
 
                 <h3>A. Local Data Storage &amp; User-Initiated Backups</h3>
                 <p>All core productivity data is stored strictly in a local database on your device and is never uploaded
-                    to SLaboratory servers:</p>
+                    to Spider Laboratory servers:</p>
                 <ul>
                     <li>Focus timer presets, active session progress, and notification sound preferences.</li>
                     <li>Tasks, categories/tags, recurring schedules, and reminders.</li>
@@ -240,6 +240,9 @@
                         a JSON copy of your local data is created on your device. If you choose to share or save an
                         exported backup file to an external folder or third-party cloud drive, that file is governed by
                         the privacy policy of your chosen storage provider.</li>
+                    <li><strong>Android Auto-Backup Disabled:</strong> Android system cloud auto-backup
+                        (<code>android:allowBackup="false"</code>) is explicitly disabled so your local database is not
+                        automatically synced to Google cloud backups.</li>
                 </ul>
 
                 <h3>B. Device Permissions (Processed On-Device Only)</h3>
@@ -248,8 +251,11 @@
                 <ul>
                     <li><strong>Notifications &amp; Exact Alarms:</strong> To alert you reliably when work intervals,
                         breaks, or scheduled task reminders complete.</li>
-                    <li><strong>Foreground Service &amp; Vibration (Android):</strong> To keep active timers, live
-                        countdown notifications, and focus audio running smoothly in the background.</li>
+                    <li><strong>Foreground Service, Vibration &amp; Wake Lock (Android):</strong> To keep active timers,
+                        live countdown notifications, keep-screen-on behavior, and focus audio running smoothly in the
+                        background.</li>
+                    <li><strong>Text-to-Speech (Voice Cues):</strong> Optional voice announcements use your device's
+                        built-in Text-to-Speech engine locally without sending voice or text data to external servers.</li>
                 </ul>
                 <p>PomoTime does not access your camera, microphone, contacts, photos library, or precise GPS location.</p>
 
@@ -320,7 +326,7 @@
                     rights regarding access, rectification, restriction, objection, or deletion of personal data. We
                     process limited diagnostic and billing metadata based on legitimate interests (maintaining app
                     reliability and security) and contractual necessity (delivering paid Premium entitlements).</p>
-                <p>Because SLaboratory does not maintain user accounts or store personal profiles on its own servers,
+                <p>Because Spider Laboratory does not maintain user accounts or store personal profiles on its own servers,
                     most data resides directly on your device. For any privacy inquiry, please reach us at the contact
                     address below.</p>
             </section>
@@ -334,13 +340,15 @@
             <section>
                 <h2>9. Contact Us</h2>
                 <p>If you have questions or requests regarding this Privacy Policy, please contact us at:</p>
-                <p><strong>Developer:</strong> SLaboratory<br>
-                   <strong>Email:</strong> <a href="mailto:slaboratory.support@gmail.com">slaboratory.support@gmail.com</a></p>
+                <p><strong>Developer:</strong> Spider Laboratory<br>
+                   <strong>Package ID:</strong> <code>com.slaboratory.pomotime</code><br>
+                   <strong>Email:</strong> <a href="mailto:slaboratory.support@gmail.com">slaboratory.support@gmail.com</a><br>
+                   <strong>Website:</strong> <a href="https://spiderlaboratory.com">https://spiderlaboratory.com</a></p>
             </section>
         </main>
 
         <footer>
-            <p>&copy; 2026 SLaboratory. All rights reserved. &bull; <a href="terms.html">Terms of Service</a></p>
+            <p>&copy; 2026 Spider Laboratory. All rights reserved. &bull; <a href="terms.html">Terms of Service</a></p>
         </footer>
     </div>
 </body>
